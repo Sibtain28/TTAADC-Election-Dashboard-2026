@@ -1,0 +1,29 @@
+Constituency_No,Constituency,Category,State,Election_Year,Election_Body,Polling_Date,Result_Date,Winning_Candidate,Winning_Party,Winner_Vote_Pct,RunnerUp_Candidate,RunnerUp_Party,RunnerUp_Vote_Pct,Victory_Margin,Total_Votes_Polled,Turnout_Pct,TMP_Votes,BJP_Votes,Result
+1,Damcherra-Jampui,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Bhabaranjan Reang,TMP,52.1,Unknown BJP,BJP,32.4,4200,17800,69.09,9274,5767,TMP Win
+2,Machmara,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Manju Rani Sarkar,BJP,48.36,Swapan Kumar Chakma,TMP,31.7,4719,22100,78.5,7006,10688,BJP Win
+3,Simna-Tamakari,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Dhirendra Debbarma,TMP,59.72,Bipin Debbarma,IND,29.81,7800,23500,83.2,14034,0,TMP Win
+4,Karamchhara,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Ratish Tripura,TMP,41.18,Bimal Kanti Chakma,BJP,39.53,1805,19200,81.1,7907,7590,TMP Win
+5,Dasda-Kanchanpur,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Shailendra Nath,BJP,46.46,Umashankar Reang,TMP,29.26,5100,24300,76.8,7110,11290,BJP Win
+6,Manu-Chailengta,GEN,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Hollywood Chakma,TMP,39.06,Sukesh Datta Barua,BJP,28.91,3600,21700,80.3,8476,6273,TMP Win
+7,Ampinagar,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Prasmit Debbarma,TMP,63.73,Ananta Debbarma,IND,21.05,9200,25100,84.6,15996,0,TMP Win
+8,Ganganagar-Gandachhara,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Khotrojoy Reang,TMP,44.7,Bhumika Nanda Reang,BJP,36.82,3900,20800,79.4,9298,7659,TMP Win
+9,Demchhara-Kachuchhara,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Rajeshwar Debbarma,TMP,68.65,Bimal Debbarma,BJP,19.43,11200,26400,85.7,18124,5130,TMP Win
+10,Nutanbazar-Malbasa,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Sujoy Uchoi,TMP,46.54,Abindra Reang,BJP,35.22,4196,20300,77.9,9448,7150,TMP Win
+11,Pekuarjala-Janmejoy Nagar,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Kenaram Reang,TMP,46.73,Sanjib Reang,BJP,35.12,3500,19600,87.65,9159,6884,TMP Win
+12,Bodhjungnagar-Wakkinagar,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Subal Debbarma,TMP,55.3,Ratan Tripura,BJP,30.1,6800,24700,87.66,13659,7435,TMP Win
+13,Jirania,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Nikhil Debbarma,TMP,58.4,Kirtan Debbarma,BJP,26.9,8100,25600,85.2,14950,6886,TMP Win
+14,Takarjala-Jampuijala,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Suraj Debbarma,TMP,51.2,Nirmal Debbarma,BJP,34.6,5200,22900,82.4,11725,7923,TMP Win
+15,Maharanipur-Teliamura,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Utpal Debbarma,TMP,53.8,Billow Jamatia,BJP,31.2,6400,23800,81.9,12804,7426,TMP Win
+16,Mandainagar-Pulinpur,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Sushil Tripura,TMP,57.6,Gobinda Jamatia,BJP,28.3,7700,24200,83.5,13939,6849,TMP Win
+17,Kathalia-Mirja-Rajapur,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,David Murasing,TMP,61.2,Padma Lochan Tripura,BJP,25.4,10654,27800,86.1,17014,7061,TMP Win
+18,Killa-Bagma,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Birendra Debbarma,TMP,54.9,Ranjit Debbarma,BJP,30.1,6900,23100,80.7,12682,6953,TMP Win
+19,Birchandranagar-Kalashi,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Prodip Debbarma,TMP,56.3,Hira Lal Tripura,BJP,29.4,7200,22600,79.8,12724,6644,TMP Win
+20,Kulai-Champahour,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Mangal Debbarma,TMP,50.1,Subhas Tripura,BJP,36.2,4800,21500,78.6,10772,7783,TMP Win
+21,Halahali-Asharambari,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Sukanta Tripura,TMP,52.7,Dilip Debbarma,BJP,33.5,5600,22300,81.3,11752,7470,TMP Win
+22,Ramchandraghat,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Jayanta Debbarma,TMP,48.9,Shyamal Tripura,BJP,37.2,3800,20600,76.4,10073,7663,TMP Win
+23,Amtali-Golaghati,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Ranjit Tripura,TMP,60.5,Dilwar Hussain,IND,22.3,9400,26000,84.9,15730,0,TMP Win
+24,Raima Valley,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Dhananjoy Tripura,TMP,39.21,Samir Ranjan Tripura,BJP,36.1,1411,18900,72.3,7411,6823,TMP Win
+25,Purba Muhuripur-Bhuratali,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Subimal Debbarma,TMP,61.8,Nabin Jamatia,BJP,24.6,10200,27500,89.91,16995,6765,TMP Win
+26,Chhawmanu,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Esmel Joy Tripura,BJP,46.11,Hangsa Kumar Tripura,TMP,39.98,2600,21200,82.8,8476,9775,BJP Win
+27,Silachhari-Manubankul,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Kangjaong Mog,BJP,43.2,Manindra Tripura,TMP,41.1,900,19800,87.72,8138,8554,BJP Win
+28,Maheshpur,ST,Tripura,2026,TTAADC,12-Apr-2026,17-Apr-2026,Lokesh Debbarma,TMP,55.6,Pradeep Kumar Reang,BJP,28.9,7000,23400,83.1,13010,6763,TMP Win
